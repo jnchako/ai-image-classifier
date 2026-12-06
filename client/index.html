@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>AI Image Classifier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <span class="tag">AI-Powered Web Service</span>
+
+        <h1>Cat or Dog?</h1>
+
+        <p class="description">
+            Upload an image and let our trained neural
+            network determine whether it is a cat or dog.
+        </p>
+
+        <form id="uploadForm">
+            <div class="upload-area">
+                <label for="imageInput">
+                    Choose an image
+                </label>
+
+                <input
+                    type="file"
+                    id="imageInput"
+                    accept="image/jpeg,image/png,image/webp"
+                    required
+                >
+
+                <p class="hint">
+                    JPEG, PNG or WEBP — Max 5 MB
+                </p>
+            </div>
+
+            <img id="preview" alt="Uploaded image preview" hidden>
+
+            <button type="submit" id="predictButton">
+                Classify Image
+            </button>
+        </form>
+
+        <div id="result" aria-live="polite" hidden>
+            <h2 id="prediction"></h2>
+            <p id="confidence"></p>
+
+            <div class="confidence-track">
+                <div id="confidenceBar"></div>
+            </div>
+        </div>
+
+        <p id="errorMessage" role="alert" hidden></p>
+
+        <footer>
+            Powered by TensorFlow, Flask and a trained CNN.
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
