@@ -31,3 +31,7 @@ datasets/
 
 # Cloud dependency testing
 cloud-test/
+
+# Local deployment dependencies
+wheels/
+cloud-test/
