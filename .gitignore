@@ -28,3 +28,6 @@ Thumbs.db
 # Training datasets
 dataset/
 datasets/
+
+# Cloud dependency testing
+cloud-test/
